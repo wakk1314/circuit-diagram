@@ -36,18 +36,24 @@
 这个仓库本身就是一个 Skill 目录，直接克隆到技能根目录即可：
 
 ```bash
-git clone https://github.com/<owner>/circuit-diagram.git \
+git clone https://github.com/wakk1314/circuit-diagram.git \
   ~/.doubao/agent_mode/workspace/.user_skills/circuit-diagram
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/<owner>/circuit-diagram.git `
+git clone https://github.com/wakk1314/circuit-diagram.git `
   "$env:USERPROFILE\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode\workspace\.user_skills\circuit-diagram"
 ```
 
 也可以直接下载 ZIP 解压到同一位置。没有第三方依赖，Python 3.8+ 即可运行。
+
+```bash
+curl -L -o circuit-diagram.zip https://github.com/wakk1314/circuit-diagram/archive/refs/heads/main.zip
+```
+
+Windows 上更省事：下载 ZIP 解压后，在解压出的目录里双击 `install.bat`（或 `powershell -ExecutionPolicy Bypass -File install.ps1`），脚本会自动复制到技能根目录。目标目录已存在时先删掉旧的，否则 git clone 会因目录非空而失败。
 
 ## 快速开始
 
